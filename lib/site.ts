@@ -448,7 +448,7 @@ export const sponsorPackages: SponsorPackage[] = [
     id: "day",
     name: "Presenting Sponsor",
     price: "$2,500",
-    summary: "Featured across both summit days, a dedicated table, and the opt-in attendee lead list.",
+    summary: "Featured across both summit days, a dedicated table, and on-site lead capture.",
     includes: [
       "Logo on attendee badges",
       "Logo on the sponsor page",
@@ -457,7 +457,6 @@ export const sponsorPackages: SponsorPackage[] = [
       "Featured logo on both days’ agenda and signage",
       "Recognition during opening remarks",
       "Dedicated table both summit days",
-      "Opt-in attendee lead list (names and emails of attendees who consent)",
       "On-site lead capture at your table via QR check-in",
       "4 full conference passes",
     ],
@@ -465,7 +464,7 @@ export const sponsorPackages: SponsorPackage[] = [
 ];
 
 export const sponsorLeadPrivacyNote =
-  "To protect attendee privacy, we never distribute unconsented email lists. Sponsor lead sharing is limited to attendees who explicitly opt in during registration or voluntarily check in at a sponsor table.";
+  "To protect attendee privacy, we never distribute unconsented email lists. On-site lead capture is limited to attendees who voluntarily check in at a sponsor table.";
 
 export const generalAdmission = {
   name: "All-access pass",

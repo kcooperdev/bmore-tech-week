@@ -46,7 +46,6 @@ const dayPerks = [
   "Featured logo on both days’ agenda and signage",
   "Recognition during opening remarks",
   "Dedicated table both summit days",
-  "Opt-in attendee lead list (names and emails of attendees who consent)",
   "On-site lead capture at your table via QR check-in",
   "4 full conference passes",
 ];
@@ -745,7 +744,6 @@ packageSlide({
     ],
     ["Speaking", "-", "-", "Opening remarks"],
     ["Exhibitor table", "-", "-", "Table both days + QR"],
-    ["Lead list", "-", "-", "Opt-in names & emails"],
     ["Passes", "1 pass", "2 passes", "4 passes"],
   ];
   const fills = [C.blue, C.orange, C.green, C.greenDeep];
@@ -753,7 +751,7 @@ packageSlide({
   const colW = [2.6, 3.0, 3.3, 3.4];
   let x = 0.55;
   const y = 1.55;
-  const rowH = [0.75, 1.55, 0.58, 0.58, 0.58, 0.58];
+  const rowH = [0.75, 1.55, 0.58, 0.58, 0.58];
 
   for (let r = 0; r < rows.length; r++) {
     let cx = x;

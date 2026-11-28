@@ -135,7 +135,6 @@ export const sponsorTierCopy = [
       "Featured logo on both days’ agenda and signage",
       "Recognition during opening remarks",
       "Dedicated table both summit days",
-      "Opt-in attendee lead list (names and emails of attendees who consent)",
       "On-site lead capture at your table via QR check-in",
       "4 full conference passes",
     ],
