@@ -1,9 +1,9 @@
 import { ScheduleBoard } from "@/components/ScheduleBoard";
-import { buildSummit, pageMeta, site, speakersAnnounce, ticketsSoonLabel } from "@/lib/site";
+import { buildSummit, pageMeta, site, ticketsSoonLabel } from "@/lib/site";
 
 export const metadata = pageMeta(
   "Schedule",
-  `${site.name} runs ${site.dates} in Baltimore, MD. ${buildSummit.name}: ${buildSummit.lede} ${speakersAnnounce}.`,
+  `${site.name} runs ${site.dates} in Baltimore, MD. ${buildSummit.name}: ${buildSummit.lede}`,
 );
 
 export default function SchedulePage() {
@@ -20,9 +20,7 @@ export default function SchedulePage() {
 
       <div className="plain-body">
         <div className="week-wrap">
-          <p className="home-speakers-note">
-            {speakersAnnounce}. Session lineup coming soon.
-          </p>
+          <p className="home-speakers-note">Session lineup coming soon.</p>
           <ScheduleBoard />
 
           <div className="week-actions">

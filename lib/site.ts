@@ -16,8 +16,7 @@ export const ticketUrl = process.env.NEXT_PUBLIC_TICKET_URL?.trim() || "";
 /** Primary nav CTA while checkout is closed (disabled). */
 export const ticketsSoonLabel = "Tickets on sale soon";
 export const ticketsSoonHint = "All-access pass · $75 when tickets open";
-export const speakersAnnounce = "Speakers announced February 2027";
-export const speakDeadlineLabel = "Deadline February 1, 2027";
+export const speakDeadlineLabel = "Speaker applications close December 18, 2026";
 
 /** Flip on when community “Fund a seat” should show again. */
 export const communitySponsorLive = true;
@@ -363,7 +362,7 @@ export const hq = {
 };
 
 export const waysIn: { href: string; title: string; text: string }[] = [
-  { href: "/speak", title: "Give a Talk", text: "Apply by February 1, 2027. Sessions across GovTech, AI, and cybersecurity." },
+  { href: "/speak", title: "Give a Talk", text: "Apply by December 18, 2026. Sessions across GovTech, AI, and cybersecurity." },
   {
     href: "/sponsors",
     title: "Sponsor",
@@ -584,4 +583,4 @@ export function pageMeta(title: string, description: string): Metadata {
 }
 
 export const homeDescription =
-  "Bmore Tech Week 2027: a regional technology conference for GovTech, AI, and cybersecurity. Three days · $75 all-access pass · April 26–28 in Baltimore. Speakers announced February 2027.";
+  "Bmore Tech Week 2027: a regional technology conference for GovTech, AI, and cybersecurity. Three days · $75 all-access pass · April 26–28 in Baltimore. Speaker applications close December 18, 2026.";

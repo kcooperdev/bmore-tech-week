@@ -6,14 +6,13 @@ import {
   pageMeta,
   passIncludes,
   site,
-  speakersAnnounce,
   ticketUrl,
   ticketsSoonHint,
 } from "@/lib/site";
 
 export const metadata = pageMeta(
   "Tickets",
-  `${site.promise} All-access pass · $75 · ${site.dates}. ${speakersAnnounce}.`,
+  `${site.promise} All-access pass · $75 · ${site.dates}.`,
 );
 
 export default function TicketsPage() {
@@ -26,7 +25,6 @@ export default function TicketsPage() {
           <p className="week-kicker">{site.dates} · Baltimore, MD</p>
           <h1>{site.promise}</h1>
           <p>{site.sell}</p>
-          <p className="home-speakers-note">{speakersAnnounce}</p>
         </header>
 
         <div className="packs-grid packs-single">
