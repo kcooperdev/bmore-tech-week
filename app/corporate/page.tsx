@@ -3,8 +3,8 @@ import { SponsorBoard } from "@/components/SponsorBoard";
 import { communitySponsorLive, pageMeta, sponsorAudience, sponsorLeadPrivacyNote } from "@/lib/site";
 
 export const metadata = pageMeta(
-  "Corporate Sponsor",
-  "Corporate sponsorship for Bmore Tech Week. Reach founders, engineers, students, and tech leaders from Baltimore and the DMV. Apply by February 15, 2027.",
+  "Sponsor Bmore Tech Week",
+  "Sponsor Bmore Tech Week and reach founders, engineers, students, and tech leaders from Baltimore and the DMV. Apply by February 15, 2027.",
 );
 
 export default function CorporateSponsorPage() {
@@ -13,8 +13,8 @@ export default function CorporateSponsorPage() {
       <div className="page-top">
         <div className="week-wrap">
           <header id="main">
-            <p className="week-kicker">Corporate · Apply by February 15, 2027</p>
-            <h1>Corporate Sponsor</h1>
+            <p className="week-kicker">Sponsor · Apply by February 15, 2027</p>
+            <h1>Become a Sponsor</h1>
             <p className="plain-lede">
               Put your company in front of founders, engineers, students, and tech leaders from Baltimore and the DMV.
             </p>

@@ -30,7 +30,7 @@ export default function CommunitySponsorPage() {
 
           <p className="community-switch">
             Sponsoring as a company?{" "}
-            <Link href="/corporate">See corporate packages</Link>
+              <Link href="/corporate">See sponsor packages</Link>
           </p>
         </div>
       </div>

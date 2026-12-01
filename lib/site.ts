@@ -18,8 +18,8 @@ export const ticketsSoonLabel = "Tickets on sale soon";
 export const ticketsSoonHint = "All-access pass · $75 when tickets open";
 export const speakDeadlineLabel = "Speaker applications close December 18, 2026";
 
-/** Flip on when community “Fund a seat” should show again. */
-export const communitySponsorLive = true;
+/** Community “Fund a seat” sponsorship is currently hidden. */
+export const communitySponsorLive = false;
 
 /** Grassroots community sponsor amounts. Every $50 funds one student or laid-off pass. */
 export const communitySponsorAmounts = [25, 50, 75, 100, 150, 200, 250] as const;
@@ -37,15 +37,9 @@ export const communitySponsorCopy = {
 
 export const sponsorPaths = [
   {
-    href: "/community",
-    title: "Fund a Seat",
-    text: "Community sponsor. Give $25–$250 and fund a seat for someone who needs it.",
-    tone: "community" as const,
-  },
-  {
     href: "/corporate",
     title: "Sponsor as a company",
-    text: "Corporate packages from $500. Logos, tables, and brand in the room.",
+    text: "Packages from $500. Logos, tables, and brand in the room.",
     tone: "corporate" as const,
   },
 ] as const;
@@ -364,7 +358,7 @@ export const hq = {
 export const waysIn: { href: string; title: string; text: string }[] = [
   { href: "/speak", title: "Give a Talk", text: "Apply by December 18, 2026. Sessions across GovTech, AI, and cybersecurity." },
   {
-    href: "/sponsors",
+    href: "/corporate",
     title: "Sponsor",
     text: communitySponsorLive
       ? "Community gifts from $25, or company packages from $500."
@@ -376,7 +370,7 @@ export const nav = {
   primary: [
     { href: "/schedule", label: "Schedule" },
     { href: "/speak", label: "Speak" },
-    { href: "/sponsors", label: "Sponsor" },
+    { href: "/corporate", label: "Sponsor" },
     { href: "/host", label: "Host an Event" },
   ],
 };
