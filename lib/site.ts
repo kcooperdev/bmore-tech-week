@@ -4,7 +4,7 @@ import type { Metadata } from "next";
  * Editable content for Bmore Tech Week 2027.
  * Add confirmed sessions, exhibitors, sponsors, and partner events here.
  * Do not add a partner event until the partnership, time, and capacity are confirmed.
- * The week is Monday, April 26 through Wednesday, April 28, 2027.
+ * Bmore Tech Week runs Tuesday, April 27 through Thursday, April 29, 2027.
  * Set phase to "live" during the week to turn the homepage into the attendee view.
  */
 
@@ -15,8 +15,8 @@ export const ticketUrl = process.env.NEXT_PUBLIC_TICKET_URL?.trim() || "";
 
 /** Primary nav CTA while checkout is closed (disabled). */
 export const ticketsSoonLabel = "Tickets on sale soon";
-export const ticketsSoonHint = "All-access pass · $75 when tickets open";
-export const speakDeadlineLabel = "Speaker applications close December 18, 2026";
+export const ticketsSoonHint = "Bmore Build Summit · $75–$109";
+export const speakDeadlineLabel = "Speaker applications close December 30, 2026";
 
 /** Community “Fund a seat” sponsorship is currently hidden. */
 export const communitySponsorLive = false;
@@ -52,28 +52,28 @@ export const site = {
   instagram: "https://www.instagram.com/bmoretechfest",
   linkedin: "https://www.linkedin.com/company/bmore-tech-fest",
   phase: "preview" as "preview" | "live",
-  liveDay: "monday" as DayId,
-  dates: "April 26–28, 2027",
+  liveDay: "tuesday" as DayId,
+  dates: "April 27–29, 2027",
   when: "",
   where: "Baltimore, Maryland",
   tagline: "Where technology’s next chapter gets built.",
   promise: "Where technology’s next chapter gets built.",
   headline: "Where Technology’s Next Chapter Gets Built.",
   sell: "Three days bringing together the people building, securing, and transforming the future of technology.",
-  ticketLine: "All-access pass · $75 · April 26–28, 2027 · Baltimore, MD",
+  ticketLine: "Bmore Build Summit · $75–$109 · April 28, 2027 · Baltimore, MD",
   idea: "More than a conference. A gathering of builders.",
-  positioning: "A regional technology conference for GovTech, AI, and cybersecurity.",
-  room: "Bring together the people shaping what’s next across government technology, artificial intelligence, and cybersecurity.",
+  positioning: "A citywide technology experience for Baltimore’s builders and community.",
+  room: "Technology professionals, founders, entrepreneurs, creatives, students, and community leaders come together to learn, build, connect, and celebrate.",
   roomHeadline: "The people shaping what’s next.",
   roomKicker: "Who you’ll meet",
   identityTitle: "More than a conference. A gathering of builders.",
   identityLede:
-    "Bmore Tech Week brings together the people, ideas, and companies shaping the future of technology. Through technical talks, panels, hands-on workshops, and meaningful connections, we’re creating a space for the region’s technology community to learn, collaborate, and build.",
+    "A three-day technology experience bringing together technology professionals, founders, entrepreneurs, creatives, students, and community leaders to learn, build, connect, and celebrate. One flagship conference anchors community events and partner-led programming.",
   passes: "Get the pass",
-  whyHeadline: "A serious regional technology conference.",
+  whyHeadline: "A citywide technology experience.",
   whyLede:
-    "Bmore Tech Week is built for the people building, securing, and transforming technology, with the energy of a culture-forward gathering and the technical depth of a developer conference.",
-  venueShort: "4MLK, Baltimore",
+    "Three days of learning, building, connection, and celebration—with one flagship summit and accessible community programming.",
+  venueShort: "Stem & Vine, Baltimore",
 };
 /** Founder story. Lives on About. Keep the homepage short. */
 export const founderStory = {
@@ -86,7 +86,7 @@ export const founderStory = {
     "Having spent nearly every summer in Baltimore growing up, he had long been drawn to the city’s culture. More than five years ago, a job brought him here for good. While living and building locally, he recognized the same potential he had seen in Atlanta: the builders are already here.",
     "That belief shaped everything that followed: helping people break into tech, building community, and growing a Baltimore-rooted network past 1,200 people. Now, that work culminates in gathering the ecosystem for three days each spring.",
     "His motto is simple: It’s never too late to start, and you’re never too old to build. The key is to keep showing up.",
-    "Bmore Tech Week exists so the people building GovTech, AI, and cybersecurity can meet, collaborate, and push the work forward in Baltimore, for the region.",
+    "Bmore Tech Week exists to make space for Baltimore’s technology community to learn, build, connect, and celebrate together.",
   ],
 };
 
@@ -110,7 +110,7 @@ export const speakExamples = [
   "What VCs look for in AI and cyber founders",
 ];
 
-export type DayId = "monday" | "tuesday" | "wednesday";
+export type DayId = "tuesday" | "wednesday" | "thursday";
 export type DayPart = "morning" | "afternoon" | "evening";
 export type Place = "hq" | "partner";
 
@@ -146,77 +146,26 @@ export type Pillar = {
   stops: DayStop[];
 };
 
-/** Shared Tue/Wed outline. Full session lineup coming soon. */
-function summitDayStops(prefix: string): DayStop[] {
-  return [
-    {
-      id: `${prefix}-morning`,
-      when: "9am–12pm",
-      where: "4MLK",
-      title: "Sessions",
-      text: "",
-      kind: "hq",
-    },
-    {
-      id: `${prefix}-lunch`,
-      when: "12–1pm",
-      where: "4MLK",
-      title: "Lunch break",
-      text: "",
-      kind: "pause",
-    },
-    {
-      id: `${prefix}-afternoon`,
-      when: "1–5pm",
-      where: "4MLK",
-      title: "Sessions",
-      text: "",
-      kind: "hq",
-    },
-  ];
-}
-
 export const pillars: Pillar[] = [
-  {
-    id: "monday",
-    day: "Monday",
-    date: "April 26",
-    name: "Monday",
-    night: "Kickoff Night",
-    question: "Who should I meet?",
-    tagline: "Kickoff Night.",
-    summary: "Open the week with attendees, speakers, and the region’s technology community.",
-    purpose: "Kick off Bmore Tech Week.",
-    stops: [
-      {
-        id: "mon-kickoff",
-        when: "Evening",
-        where: "",
-        title: "Kickoff Night",
-        text: "Open the week with attendees, speakers, and the region’s technology community.",
-        kind: "city",
-      },
-    ],
-  },
   {
     id: "tuesday",
     day: "Tuesday",
     date: "April 27",
     name: "Tuesday",
-    night: "Hosted events",
-    question: "What can we build?",
-    tagline: "Bmore Build Summit · 9am–5pm",
-    summary: "GovTech, AI, and cybersecurity by day. Community-hosted events around the city after 5:30.",
-    purpose: "Technical talks, panels, and workshops across three pillars.",
+    night: "Kickoff",
+    question: "Who should I meet?",
+    tagline: "Bmore Tech Week Kickoff · 6–8pm",
+    summary: "An evening bringing together Baltimore’s technology community to officially kick off Bmore Tech Week.",
+    purpose: "Free with RSVP · Food and beverages available for purchase.",
     stops: [
-      ...summitDayStops("tue"),
       {
-        id: "tue-evening",
-        when: "Evening",
-        where: "",
-        title: "Hosted events",
-        text: "Community-hosted gatherings at venues across the city.",
-        kind: "city",
+        id: "tue-arrival", when: "6–6:30pm", where: "Stem & Vine", title: "Arrival & Networking", text: "", kind: "hq",
+      },
+      {
+        id: "tue-welcome", when: "6:30–6:45pm", where: "Stem & Vine", title: "Welcome Remarks & Sponsor Recognition", text: "", kind: "hq",
+      },
+      {
+        id: "tue-open", when: "6:45–8pm", where: "Stem & Vine", title: "Open Networking", text: "Food and beverages available for purchase.", kind: "hq",
       },
     ],
   },
@@ -225,61 +174,79 @@ export const pillars: Pillar[] = [
     day: "Wednesday",
     date: "April 28",
     name: "Wednesday",
-    night: "Closing Night",
-    question: "What comes next?",
-    tagline: "Bmore Build Summit · 9am–5pm",
-    summary: "GovTech, AI, and cybersecurity continue, then Closing Night.",
-    purpose: "Finish the summit, then close the week together.",
+    night: "Bmore Build Summit",
+    question: "What can we build?",
+    tagline: "Bmore Build Summit · 9am–7pm",
+    summary: "The flagship conference: 12 technology talks across three stages, interactive breakouts, a roundtable, and a featured panel.",
+    purpose: "Stem & Vine · $75–$109 · Breakfast and lunch included subject to sponsorship funding.",
     stops: [
-      ...summitDayStops("wed"),
-      {
-        id: "wed-closing",
-        when: "Evening",
-        where: "",
-        title: "Closing Night",
-        text: "Close the week with attendees, speakers, and the region’s technology community.",
-        kind: "city",
-      },
+      { id: "wed-registration", when: "9–11:30am", where: "Stem & Vine", title: "Registration, Coffee & Breakfast", text: "", kind: "hq" },
+      { id: "wed-opening", when: "11:30am–12pm", where: "Stem & Vine", title: "Opening Remarks", text: "", kind: "hq" },
+      { id: "wed-talks1", when: "12–1pm", where: "Stem & Vine", title: "Technology Talks · Session 1", text: "", kind: "hq" },
+      { id: "wed-lunch", when: "1–2pm", where: "Stem & Vine", title: "Lunch & Networking", text: "", kind: "pause" },
+      { id: "wed-talks2", when: "2–3pm", where: "Stem & Vine", title: "Technology Talks · Session 2", text: "", kind: "hq" },
+      { id: "wed-break1", when: "3–3:30pm", where: "Stem & Vine", title: "Networking Break", text: "", kind: "pause" },
+      { id: "wed-breakout", when: "3:30–4pm", where: "Stem & Vine", title: "Interactive Breakout Sessions", text: "", kind: "hq" },
+      { id: "wed-roundtable", when: "4–5pm", where: "Stem & Vine", title: "Roundtable Session", text: "", kind: "hq" },
+      { id: "wed-break2", when: "5–5:30pm", where: "Stem & Vine", title: "Networking Break", text: "", kind: "pause" },
+      { id: "wed-panel", when: "5:30–6:45pm", where: "Stem & Vine", title: "Featured Panel", text: "", kind: "hq" },
+      { id: "wed-closing", when: "6:45–7pm", where: "Stem & Vine", title: "Summit Closing Remarks", text: "", kind: "hq" },
+      { id: "wed-reception", when: "6–10pm", where: "The Garden Restaurant", title: "Bmore Build Networking Reception", text: "$25 or included with a Summit pass. Food and beverages available for purchase.", kind: "city" },
+    ],
+  },
+  {
+    id: "thursday",
+    day: "Thursday",
+    date: "April 29",
+    name: "Thursday",
+    night: "Community Day",
+    question: "What comes next?",
+    tagline: "Community Day & Partner Activations",
+    summary: "Free coworking and networking by day, with partner activations in the evening.",
+    purpose: "Community coworking · 9am–4pm · Coworking venue to be announced.",
+    stops: [
+      { id: "thu-cowork", when: "9am–4pm", where: "Coworking venue (TBA)", title: "Community Coworking", text: "Free open coworking and networking for tech professionals, founders, entrepreneurs, creatives, and remote workers.", kind: "hq" },
+      { id: "thu-activations", when: "After 4pm", where: "Partner venues (TBA)", title: "Partner Activations", text: "", kind: "city" },
     ],
   },
 ];
 
-/** Three technology pillars that run through the Bmore Build Summit. */
+/** Broad programming areas featured across the Bmore Build Summit. */
 export const techPillars = [
   {
-    id: "govtech",
-    label: "GovTech",
-    name: "GovTech",
-    text: "The future of government technology, public-sector innovation, civic technology, federal systems, and digital transformation.",
+    id: "tuesday",
+    label: "Build",
+    name: "Engineering & Artificial Intelligence",
+    text: "Explore how technology gets built, from software engineering and AI to product management and entrepreneurship.",
     focus: [
-      "Public-sector innovation",
-      "Civic technology",
-      "Federal systems",
-      "Digital transformation",
+      "Software engineering",
+      "Artificial intelligence",
+      "Product management",
+      "Entrepreneurship",
     ],
   },
   {
-    id: "ai",
-    label: "Artificial Intelligence",
-    name: "Artificial Intelligence",
-    text: "AI engineering, generative AI, intelligent automation, AI applications, and the future of building with AI.",
+    id: "wednesday",
+    label: "Design & Deliver",
+    name: "Product, UX & Public Interest Tech",
+    text: "Shape useful, accessible experiences across digital products, government technology, and healthcare.",
     focus: [
-      "AI engineering",
-      "Generative AI",
-      "Intelligent automation",
-      "Building with AI",
+      "Product management",
+      "UX and design",
+      "GovTech",
+      "HealthTech",
     ],
   },
   {
-    id: "cyber",
-    label: "Cybersecurity",
-    name: "Cybersecurity",
-    text: "Cyber defense, threat intelligence, security engineering, cloud security, and protecting critical infrastructure.",
+    id: "thursday",
+    label: "Secure & Discover",
+    name: "Cybersecurity & Life Sciences",
+    text: "Examine how technology protects critical systems and advances discovery in life sciences.",
     focus: [
-      "Cyber defense",
-      "Threat intelligence",
+      "Cybersecurity",
+      "Life sciences",
       "Security engineering",
-      "Cloud security",
+      "Emerging technologies",
     ],
   },
 ] as const;
@@ -292,12 +259,12 @@ export const tracks = techPillars.map((pillar) => ({
 
 export const buildSummit = {
   name: "Bmore Build Summit",
-  kicker: "The main conference · Included with your pass",
-  promise: "Two days. Three pillars. One summit.",
-  lede: "April 27–28 at 4MLK. The main two-day conference inside Bmore Tech Week: technical talks, panels, and workshops across GovTech, artificial intelligence, and cybersecurity. Including founders and investors building across those pillars.",
-  venue: "4MLK · Baltimore, MD",
-  dates: "April 27–28, 2027",
-  price: "$75 all-access pass",
+  kicker: "The flagship conference · Wednesday, April 28",
+  promise: "12 talks. Three stages. One summit.",
+  lede: "April 28 at Stem & Vine. The flagship technology conference: 12 talks across three stages, interactive breakouts, a roundtable, and a featured panel.",
+  venue: "Stem & Vine · Baltimore, MD",
+  dates: "April 28, 2027",
+  price: "$75–$109",
   included: "Included with your Bmore Tech Week pass",
   taglinePair: ["Build", "Secure", "Transform"],
   /** Alias so existing maps keep working; these are pillars, not parallel tracks. */
@@ -311,41 +278,38 @@ export const buildSummit = {
 };
 
 export const passIncludes = [
-  "Entry to Monday Kickoff Night",
-  "Both full days of the Bmore Build Summit",
-  "Access to all summit talks and workshops across three pillars",
-  "Breakfast both summit days with coffee, donuts, and fruit",
-  "Entry to Wednesday Closing Night",
-  "A professional headshot",
+  "Entry to the Bmore Build Summit on April 28",
+  "Access to talks, breakouts, roundtable, and featured panel",
+  "Breakfast and lunch, subject to sponsorship funding",
+  "Networking reception at The Garden Restaurant",
 ];
 
 export const sponsorAudience = [
-  "Government technology leaders",
-  "AI engineers and practitioners",
-  "Cybersecurity professionals",
-  "Software engineers and technical architects",
-  "Founders building GovTech, AI, and cybersecurity companies",
-  "Investors and technology executives",
+  "Technology professionals",
+  "Founders and entrepreneurs",
+  "Creatives and students",
+  "Community leaders and remote workers",
+  "Product, UX, and design practitioners",
+  "Technology executives and investors",
 ];
 
 /** Confirmed founding supporters only. Add a name when the partnership is real. */
 export const foundingSupporters: { name: string; role: string }[] = [
-  { name: "4MLK", role: "Venue partner" },
+  { name: "Stem & Vine", role: "Venue" },
 ];
 
 export const scheduleExperiences =
-  "Kickoff Night on Monday, Bmore Build Summit Tuesday–Wednesday across GovTech, AI, and cybersecurity, community-hosted events Tuesday evening, and Closing Night on Wednesday.";
+  "Tuesday kickoff at Stem & Vine, Wednesday Bmore Build Summit and evening reception, and Thursday community coworking and partner activations.";
 
 export const hq = {
   name: "Bmore Tech Week HQ",
-  venue: "4MLK",
-  street: "4 N. Martin Luther King Jr. Blvd.",
-  cityLine: "Baltimore, MD 21201",
-  mapsUrl:
-    "https://www.google.com/maps/search/?api=1&query=4+N+Martin+Luther+King+Jr+Blvd+Baltimore+MD+21201",
+  venue: "Stem & Vine",
+  street: "",
+  cityLine: "Baltimore, MD",
+  mapsUrl: "",
   holds: [
     "Registration and check-in",
-    "Coworking",
+    "Community kickoff and summit",
     "Main programming",
     "Workshops",
     "Talks",
@@ -356,7 +320,7 @@ export const hq = {
 };
 
 export const waysIn: { href: string; title: string; text: string }[] = [
-  { href: "/speak", title: "Give a Talk", text: "Apply by December 18, 2026. Sessions across GovTech, AI, and cybersecurity." },
+  { href: "/speak", title: "Give a Talk", text: "Apply by December 30, 2026. Sessions across technology, design, and entrepreneurship." },
   {
     href: "/corporate",
     title: "Sponsor",
@@ -460,8 +424,8 @@ export const sponsorLeadPrivacyNote =
   "To protect attendee privacy, we never distribute unconsented email lists. On-site lead capture is limited to attendees who voluntarily check in at a sponsor table.";
 
 export const generalAdmission = {
-  name: "All-access pass",
-  price: 75,
+  name: "Bmore Build Summit Pass",
+  price: "$75–$109",
 };
 
 export const partnerFilters = [
@@ -577,4 +541,4 @@ export function pageMeta(title: string, description: string): Metadata {
 }
 
 export const homeDescription =
-  "Bmore Tech Week 2027: a regional technology conference for GovTech, AI, and cybersecurity. Three days · $75 all-access pass · April 26–28 in Baltimore. Speaker applications close December 18, 2026.";
+  "Bmore Tech Week is a three-day technology experience in Baltimore, April 27–29, 2027, with a flagship summit, free community events, and partner-led programming.";

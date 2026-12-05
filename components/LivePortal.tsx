@@ -76,9 +76,7 @@ export function LivePortal() {
             <Link href={`/schedule#${day.id}`} className="underline underline-offset-4">
               View today&apos;s schedule
             </Link>
-            <a href={hq.mapsUrl} className="underline underline-offset-4" target="_blank" rel="noreferrer">
-              Directions to 4MLK
-            </a>
+            {hq.mapsUrl ? <a href={hq.mapsUrl} className="underline underline-offset-4" target="_blank" rel="noreferrer">Directions to {hq.venue}</a> : null}
           </div>
         </div>
         <div className="live-grid">
@@ -91,7 +89,7 @@ export function LivePortal() {
             {today[1] ? <Item item={today[1]} /> : <Stop stop={hqStops[1]} />}
           </article>
           <article>
-            <h3>At 4MLK</h3>
+            <h3>At {hq.venue}</h3>
             {today.some((item) => item.place === "hq") ? (
               <List items={today.filter((item) => item.place === "hq")} />
             ) : (

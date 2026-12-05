@@ -12,7 +12,7 @@ export default function ConductPage() {
       <PageHeader eyebrow="Community" title="Be decent" lede="You don't need a tech title to be here." />
       <div className="plain-body">
         <div className="week-wrap narrow-copy">
-            <p>Harassment is not part of Bmore Tech Week. That includes 4MLK and the networking events.</p>
+            <p>Harassment is not part of Bmore Tech Week. That includes Stem & Vine, The Garden Restaurant, and all community and partner events.</p>
             <p>
               If something is off, tell an organizer or email <a href={`mailto:${site.email}`}>{site.email}</a>.
             </p>

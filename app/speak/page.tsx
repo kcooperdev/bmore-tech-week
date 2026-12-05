@@ -4,7 +4,7 @@ import { pageMeta, site } from "@/lib/site";
 
 export const metadata = pageMeta(
   "Give a Talk",
-  "Pitch a workshop or tech talk at Bmore Tech Week across GovTech, AI, and cybersecurity. Applications close December 18, 2026.",
+  "Pitch a workshop or tech talk at Bmore Tech Week across AI, software engineering, product, design, cybersecurity, GovTech, HealthTech, life sciences, and entrepreneurship. Applications close December 30, 2026.",
 );
 
 const formats = new Set(["workshop", "techtalk"]);
@@ -22,11 +22,12 @@ export default async function SpeakPage({
       <div className="page-top">
         <div className="week-wrap speak-flow">
           <header id="main">
-            <p className="week-kicker">Applications close December 18, 2026</p>
+            <p className="week-kicker">Applications close December 30, 2026</p>
             <h1>Share the work</h1>
             <p className="plain-lede">
-              Pitch a workshop or tech talk for the Bmore Build Summit across GovTech, artificial
-              intelligence, and cybersecurity.
+              Pitch a workshop or tech talk for the Bmore Build Summit across artificial
+              intelligence, software engineering, product management, UX and design, cybersecurity,
+              GovTech, HealthTech, life sciences, and entrepreneurship.
             </p>
           </header>
           <ApplyForm

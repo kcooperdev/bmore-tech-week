@@ -50,7 +50,7 @@ export default async function Home({
             <h2 id="pillars-title" className="week-title week-title-sm">
               {buildSummit.name}
             </h2>
-            <p className="week-lede">{buildSummit.lede}</p>
+            <p className="week-lede">{buildSummit.lede} Programming spans AI, software engineering, product management, UX and design, cybersecurity, GovTech, HealthTech, life sciences, and entrepreneurship.</p>
             <ul className="pillar-grid">
               {techPillars.map((pillar) => (
                 <li key={pillar.id}>

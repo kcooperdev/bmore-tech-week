@@ -35,15 +35,11 @@ function list(value: unknown) {
   return one ? [one] : [];
 }
 
-/** The live database accepts the April 2027 week. The public days are April 26–28. */
+/** Preferred speaker days for the April 2027 program. */
 function datesFor(value: unknown) {
   const map: Record<string, string> = {
-    monday: "2027-04-26",
-    tuesday: "2027-04-27",
     wednesday: "2027-04-28",
-    connect: "2027-04-26",
-    build: "2027-04-27",
-    opportunity: "2027-04-28",
+    build: "2027-04-28",
   };
   const dates = list(value)
     .map((item) => {
@@ -51,7 +47,7 @@ function datesFor(value: unknown) {
       return Object.entries(map).find(([day]) => key.startsWith(day))?.[1] ?? "";
     })
     .filter(Boolean);
-  return dates.length ? dates : ["2027-04-26", "2027-04-27", "2027-04-28"];
+  return dates.length ? dates : ["2027-04-28"];
 }
 
 function optional(value: unknown, label: string, max = 500) {
@@ -148,16 +144,15 @@ export async function saveSpeaker(body: Record<string, unknown>) {
     previousTalks,
     firstTimeSpeaker,
     accessibility: "",
-    panelistFallback: oneOf(body.panelist, "Panel preference", ["yes", "no"]),
+    panelistFallback: "no",
     notes: optional(body.notes, "Notes", 2000),
     linkedinUrl: siteUrl(body.linkedinUrl, "LinkedIn"),
     websiteUrl: "",
   };
 
   const dayLabel: Record<string, string> = {
-    "2027-04-27": "Tuesday, April 27 · 9 a.m.–5 p.m.",
-    "2027-04-28": "Wednesday, April 28 · 9 a.m.–5 p.m.",
-    Any: "Either day / no preference",
+    "2027-04-28": "Wednesday, April 28 · 9 a.m.–7 p.m.",
+    Any: "No preference",
   };
   const formatLabel: Record<string, string> = {
     workshop: "Workshop",

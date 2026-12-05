@@ -64,7 +64,7 @@ export function HarborScene() {
 
       if (night > 0.8 && !announced.current) {
         announced.current = true;
-        setStatus("Bmore Tech Week. April 26 through April 28.");
+        setStatus("Bmore Tech Week. April 27 through April 29.");
       }
       if (night < 0.2 && announced.current) {
         announced.current = false;
@@ -111,7 +111,7 @@ export function HarborScene() {
       ref={pin}
       className={pinClass}
       data-nav-tone={navTone}
-      aria-label="Bmore Tech Week. April 26 through April 28, from sunset into night."
+      aria-label="Bmore Tech Week. April 27 through April 29, from sunset into night."
     >
       <Topbar scene />
       <div className="cycle-progress" aria-hidden="true" />
@@ -163,7 +163,7 @@ export function HarborScene() {
         <main className="night-title" id="main" tabIndex={-1}>
           <div className="night-title-inner">
             <p className="night-eyebrow">
-              <time dateTime="2027-04-26/2027-04-28">{site.dates}</time>
+              <time dateTime="2027-04-27/2027-04-29">{site.dates}</time>
               <span aria-hidden="true"> · </span>
               <span>Baltimore, MD</span>
             </p>
@@ -174,13 +174,6 @@ export function HarborScene() {
               </span>
             </h1>
             <p className="night-headline">{site.headline}</p>
-            <p className="night-pillars" aria-label="Technology pillars">
-              <span>GovTech</span>
-              <span aria-hidden="true">·</span>
-              <span>AI</span>
-              <span aria-hidden="true">·</span>
-              <span>Cybersecurity</span>
-            </p>
             <button type="button" className="night-cta is-soon" disabled aria-disabled="true">
               {ticketsSoonLabel}
             </button>

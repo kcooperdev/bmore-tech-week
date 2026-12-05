@@ -1,7 +1,6 @@
 import { Check, Ticket } from "lucide-react";
 import { PassInterest } from "@/components/PassInterest";
 import {
-  formatPrice,
   generalAdmission,
   pageMeta,
   passIncludes,
@@ -12,7 +11,7 @@ import {
 
 export const metadata = pageMeta(
   "Tickets",
-  `${site.promise} All-access pass · $75 · ${site.dates}.`,
+  `${site.promise} Summit admission $75–$109 · ${site.dates}.`,
 );
 
 export default function TicketsPage() {
@@ -33,8 +32,8 @@ export default function TicketsPage() {
               <Ticket size={18} strokeWidth={2.25} aria-hidden="true" />
               {generalAdmission.name}
             </p>
-            <p className="pack-price">{formatPrice(generalAdmission.price)}</p>
-            <h2 className="pack-includes-title">What your all-access pass includes</h2>
+            <p className="pack-price">{generalAdmission.price}</p>
+            <h2 className="pack-includes-title">What your summit pass includes</h2>
             <ul className="pack-rows">
               {passIncludes.map((item) => (
                 <li key={item}>

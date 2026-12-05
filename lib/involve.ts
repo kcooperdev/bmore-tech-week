@@ -46,11 +46,10 @@ export const programNights = [
   { value: "Any", label: "No preference" },
 ];
 
-/** Summit speaking days on the live Give a Talk flow. */
+/** Summit day on the Give a Talk flow. */
 export const speakDays = [
-  { value: "2027-04-27", label: "Tuesday, April 27 · 9 a.m.–5 p.m." },
-  { value: "2027-04-28", label: "Wednesday, April 28 · 9 a.m.–5 p.m." },
-  { value: "Any", label: "Either day / no preference" },
+  { value: "2027-04-28", label: "Wednesday, April 28 · 9 a.m.–7 p.m." },
+  { value: "Any", label: "No preference" },
 ];
 
 export const partnerNights = ["Tuesday · April 27"];
@@ -328,17 +327,6 @@ export const speakFields: ApplyField[] = [
     type: "radio",
     required: true,
     choices: speakDays,
-    step: "Day & fit",
-  },
-  {
-    name: "panelist",
-    label: "If we can’t take this session, can we add you to a panel?",
-    type: "radio",
-    required: true,
-    choices: [
-      { value: "yes", label: "Yes, consider me for a panel" },
-      { value: "no", label: "No, only this session" },
-    ],
     step: "Day & fit",
   },
   {

@@ -226,7 +226,8 @@ html:has(.harbor-pin) body {
     0 8px 24px rgb(7 11 22 / 0.5);
 }
 
-.night-pillars > span[aria-hidden="true"] {
+.night-pillars > span[aria-hidden="true"],
+.night-pillars > span > span[aria-hidden="true"] {
   color: rgb(243 234 215 / 0.55);
 }
 
