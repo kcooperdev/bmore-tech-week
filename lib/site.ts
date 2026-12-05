@@ -201,12 +201,13 @@ export const pillars: Pillar[] = [
     name: "Thursday",
     night: "Community Day",
     question: "What comes next?",
-    tagline: "Community Day & Partner Activations",
-    summary: "Free coworking and networking by day, with partner activations in the evening.",
+    tagline: "Community Day · Official Closing Reception · Partner Events",
+    summary: "Free coworking and networking by day, followed by Bmore Tech Week’s official closing reception and partner events in the evening.",
     purpose: "Community coworking · 9am–4pm · Coworking venue to be announced.",
     stops: [
       { id: "thu-cowork", when: "9am–4pm", where: "Coworking venue (TBA)", title: "Community Coworking", text: "Free open coworking and networking for tech professionals, founders, entrepreneurs, creatives, and remote workers.", kind: "hq" },
-      { id: "thu-activations", when: "After 4pm", where: "Partner venues (TBA)", title: "Partner Activations", text: "", kind: "city" },
+      { id: "thu-closing", when: "4:30–5pm", where: "Venue to be announced", title: "Official Bmore Tech Week Closing Reception", text: "Celebrate the week and connect with the Baltimore tech community.", kind: "hq" },
+      { id: "thu-activations", when: "After 5:30pm", where: "Partner venues (TBA)", title: "Partner Events", text: "Partner-hosted events and activations; details to be announced.", kind: "city" },
     ],
   },
 ];
@@ -299,7 +300,7 @@ export const foundingSupporters: { name: string; role: string }[] = [
 ];
 
 export const scheduleExperiences =
-  "Tuesday kickoff at Stem & Vine, Wednesday Bmore Build Summit and evening reception, and Thursday community coworking and partner activations.";
+  "Tuesday kickoff at Stem & Vine, Wednesday Bmore Build Summit and evening reception, and Thursday community coworking, the official closing reception, and partner events.";
 
 export const hq = {
   name: "Bmore Tech Week HQ",
