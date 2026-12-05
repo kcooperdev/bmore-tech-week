@@ -206,8 +206,8 @@ export const pillars: Pillar[] = [
     purpose: "Community coworking · 9am–4pm · Coworking venue to be announced.",
     stops: [
       { id: "thu-cowork", when: "9am–4pm", where: "Coworking venue (TBA)", title: "Community Coworking", text: "Free open coworking and networking for tech professionals, founders, entrepreneurs, creatives, and remote workers.", kind: "hq" },
-      { id: "thu-closing", when: "4:30–5pm", where: "Venue to be announced", title: "Official Bmore Tech Week Closing Reception", text: "Celebrate the week and connect with the Baltimore tech community.", kind: "hq" },
-      { id: "thu-activations", when: "After 5:30pm", where: "Partner venues (TBA)", title: "Partner Events", text: "Partner-hosted events and activations; details to be announced.", kind: "city" },
+      { id: "thu-closing", when: "4:30–6pm", where: "Venue to be announced", title: "Official Bmore Tech Week Closing Reception", text: "Celebrate the week and connect with the Baltimore tech community.", kind: "hq" },
+      { id: "thu-activations", when: "After 6pm", where: "Partner venues (TBA)", title: "Partner Events", text: "Partner-hosted events and activations; details to be announced.", kind: "city" },
     ],
   },
 ];
