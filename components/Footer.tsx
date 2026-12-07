@@ -21,7 +21,7 @@ export function Footer() {
             <p>
               {hq.name}
               <br />
-              {hq.venue}
+              <a href={hq.websiteUrl} target="_blank" rel="noreferrer">{hq.venue}</a>
               <br />
               {hq.street}
               <br />

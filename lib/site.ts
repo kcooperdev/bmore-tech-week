@@ -305,9 +305,10 @@ export const scheduleExperiences =
 export const hq = {
   name: "Bmore Tech Week HQ",
   venue: "Stem & Vine",
-  street: "",
-  cityLine: "Baltimore, MD",
-  mapsUrl: "",
+  websiteUrl: "https://www.stemandvinebaltimore.com/",
+  street: "326 N Charles St",
+  cityLine: "Baltimore, MD 21201",
+  mapsUrl: "https://www.google.com/maps/search/?api=1&query=326+N+Charles+St%2C+Baltimore%2C+MD+21201",
   holds: [
     "Registration and check-in",
     "Community kickoff and summit",

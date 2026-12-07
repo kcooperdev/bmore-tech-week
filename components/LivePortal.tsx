@@ -89,7 +89,7 @@ export function LivePortal() {
             {today[1] ? <Item item={today[1]} /> : <Stop stop={hqStops[1]} />}
           </article>
           <article>
-            <h3>At {hq.venue}</h3>
+            <h3>At <a href={hq.websiteUrl} className="underline underline-offset-4" target="_blank" rel="noreferrer">{hq.venue}</a></h3>
             {today.some((item) => item.place === "hq") ? (
               <List items={today.filter((item) => item.place === "hq")} />
             ) : (
