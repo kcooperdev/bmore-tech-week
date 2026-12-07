@@ -23,9 +23,11 @@ export function Footer() {
               <br />
               <a href={hq.websiteUrl} target="_blank" rel="noreferrer">{hq.venue}</a>
               <br />
-              {hq.street}
-              <br />
-              {hq.cityLine}
+              <span className="hq-address">
+                {hq.street}
+                <br />
+                {hq.cityLine}
+              </span>
             </p>
             <p>
               {hq.mapsUrl ? <a href={hq.mapsUrl} target="_blank" rel="noreferrer">Directions to {hq.venue}</a> : "Venue address coming soon"}

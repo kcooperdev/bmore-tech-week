@@ -1309,6 +1309,11 @@ html:has(.harbor-pin) body {
   text-decoration: none;
 }
 
+.harbor-footer-meta .hq-address {
+  display: inline-block;
+  margin-top: 0.35rem;
+}
+
 .plain-page {
   background: var(--paper);
   color: var(--ink);
