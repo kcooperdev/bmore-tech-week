@@ -48,7 +48,7 @@ export const site = {
   name: "Bmore Tech Week",
   year: 2027,
   url: "https://bmoretechweek.com",
-  email: "team@bmoretechweek.com",
+  email: "hello@bmoretechweek.com",
   instagram: "https://www.instagram.com/bmoretechfest",
   linkedin: "https://www.linkedin.com/company/bmore-tech-fest",
   phase: "preview" as "preview" | "live",
